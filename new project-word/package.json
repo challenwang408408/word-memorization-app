@@ -1,0 +1,15 @@
+{
+  "name": "memo-word-workspace",
+  "private": true,
+  "workspaces": [
+    "memo-word"
+  ],
+  "scripts": {
+    "dev": "npm -w memo-word run dev",
+    "build": "npm -w memo-word run build",
+    "preview": "npm -w memo-word run preview",
+    "lint": "npm -w memo-word run lint",
+    "test": "npm -w memo-word run test",
+    "typecheck": "npm -w memo-word run typecheck"
+  }
+}

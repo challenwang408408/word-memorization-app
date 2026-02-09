@@ -1,0 +1,801 @@
+{
+  "version": "1.0.0",
+  "description": "MemoWord 初学者词库 - 包含基础英语单词",
+  "wordCount": 60,
+  "words": [
+    {
+      "id": "w001",
+      "spelling": "apple",
+      "phonetic": "/ˈæp.əl/",
+      "definitions": [
+        { "pos": "n.", "cn": "苹果", "en": "A round fruit with red, green, or yellow skin and white flesh." }
+      ],
+      "examples": [
+        { "en": "I eat an apple every day.", "cn": "我每天吃一个苹果。" },
+        { "en": "The apple is red and sweet.", "cn": "这个苹果又红又甜。" }
+      ],
+      "tags": ["basic", "food", "fruit", "level-1"]
+    },
+    {
+      "id": "w002",
+      "spelling": "book",
+      "phonetic": "/bʊk/",
+      "definitions": [
+        { "pos": "n.", "cn": "书；书籍", "en": "A written or printed work consisting of pages." },
+        { "pos": "v.", "cn": "预订；预约", "en": "To arrange to have or use something at a particular time." }
+      ],
+      "examples": [
+        { "en": "I am reading a book.", "cn": "我正在读一本书。" },
+        { "en": "Please book a table for two.", "cn": "请预订一张两人桌。" }
+      ],
+      "tags": ["basic", "school", "level-1"]
+    },
+    {
+      "id": "w003",
+      "spelling": "cat",
+      "phonetic": "/kæt/",
+      "definitions": [
+        { "pos": "n.", "cn": "猫", "en": "A small furry animal with four legs that is often kept as a pet." }
+      ],
+      "examples": [
+        { "en": "The cat is sleeping on the sofa.", "cn": "猫正在沙发上睡觉。" },
+        { "en": "My cat likes to play with balls.", "cn": "我的猫喜欢玩球。" }
+      ],
+      "tags": ["basic", "animal", "pet", "level-1"]
+    },
+    {
+      "id": "w004",
+      "spelling": "dog",
+      "phonetic": "/dɔːɡ/",
+      "definitions": [
+        { "pos": "n.", "cn": "狗", "en": "A common animal with four legs, often kept as a pet or used for work." }
+      ],
+      "examples": [
+        { "en": "The dog is running in the park.", "cn": "狗在公园里跑。" },
+        { "en": "I walk my dog every morning.", "cn": "我每天早上遛狗。" }
+      ],
+      "tags": ["basic", "animal", "pet", "level-1"]
+    },
+    {
+      "id": "w005",
+      "spelling": "eat",
+      "phonetic": "/iːt/",
+      "definitions": [
+        { "pos": "v.", "cn": "吃", "en": "To put food into the mouth, chew it, and swallow it." }
+      ],
+      "examples": [
+        { "en": "I eat breakfast at 7 o'clock.", "cn": "我七点吃早餐。" },
+        { "en": "What do you want to eat?", "cn": "你想吃什么？" }
+      ],
+      "tags": ["basic", "action", "food", "level-1"]
+    },
+    {
+      "id": "w006",
+      "spelling": "family",
+      "phonetic": "/ˈfæm.əl.i/",
+      "definitions": [
+        { "pos": "n.", "cn": "家庭；家人", "en": "A group of people who are related to each other." }
+      ],
+      "examples": [
+        { "en": "I love my family.", "cn": "我爱我的家人。" },
+        { "en": "We have dinner with the family on Sundays.", "cn": "我们星期天和家人一起吃晚餐。" }
+      ],
+      "tags": ["basic", "people", "level-1"]
+    },
+    {
+      "id": "w007",
+      "spelling": "good",
+      "phonetic": "/ɡʊd/",
+      "definitions": [
+        { "pos": "adj.", "cn": "好的；优秀的", "en": "Of a high quality, standard, or level." },
+        { "pos": "adj.", "cn": "善良的", "en": "Morally right; kind." }
+      ],
+      "examples": [
+        { "en": "This is a good book.", "cn": "这是一本好书。" },
+        { "en": "She is a good person.", "cn": "她是一个好人。" }
+      ],
+      "tags": ["basic", "adjective", "level-1"]
+    },
+    {
+      "id": "w008",
+      "spelling": "happy",
+      "phonetic": "/ˈhæp.i/",
+      "definitions": [
+        { "pos": "adj.", "cn": "快乐的；高兴的", "en": "Feeling or showing pleasure or contentment." }
+      ],
+      "examples": [
+        { "en": "I am very happy today.", "cn": "我今天很高兴。" },
+        { "en": "Happy birthday to you!", "cn": "祝你生日快乐！" }
+      ],
+      "tags": ["basic", "emotion", "adjective", "level-1"]
+    },
+    {
+      "id": "w009",
+      "spelling": "house",
+      "phonetic": "/haʊs/",
+      "definitions": [
+        { "pos": "n.", "cn": "房子；住宅", "en": "A building for people to live in." }
+      ],
+      "examples": [
+        { "en": "We live in a big house.", "cn": "我们住在一栋大房子里。" },
+        { "en": "The house has three bedrooms.", "cn": "这栋房子有三间卧室。" }
+      ],
+      "tags": ["basic", "building", "level-1"]
+    },
+    {
+      "id": "w010",
+      "spelling": "jump",
+      "phonetic": "/dʒʌmp/",
+      "definitions": [
+        { "pos": "v.", "cn": "跳；跳跃", "en": "To push yourself off the ground and into the air using your legs." }
+      ],
+      "examples": [
+        { "en": "The rabbit can jump very high.", "cn": "兔子可以跳得很高。" },
+        { "en": "Children like to jump on the bed.", "cn": "孩子们喜欢在床上跳。" }
+      ],
+      "tags": ["basic", "action", "level-1"]
+    },
+    {
+      "id": "w011",
+      "spelling": "kind",
+      "phonetic": "/kaɪnd/",
+      "definitions": [
+        { "pos": "adj.", "cn": "善良的；友好的", "en": "Generous, helpful, and caring about other people." },
+        { "pos": "n.", "cn": "种类；类型", "en": "A group of people or things that have similar characteristics." }
+      ],
+      "examples": [
+        { "en": "She is very kind to everyone.", "cn": "她对每个人都很友好。" },
+        { "en": "What kind of music do you like?", "cn": "你喜欢什么类型的音乐？" }
+      ],
+      "tags": ["basic", "adjective", "level-1"]
+    },
+    {
+      "id": "w012",
+      "spelling": "learn",
+      "phonetic": "/lɜːn/",
+      "definitions": [
+        { "pos": "v.", "cn": "学习；学会", "en": "To get knowledge or skill in a new subject or activity." }
+      ],
+      "examples": [
+        { "en": "I want to learn English.", "cn": "我想学英语。" },
+        { "en": "You can learn a lot from books.", "cn": "你可以从书中学到很多。" }
+      ],
+      "tags": ["basic", "action", "school", "level-1"]
+    },
+    {
+      "id": "w013",
+      "spelling": "mother",
+      "phonetic": "/ˈmʌð.ər/",
+      "definitions": [
+        { "pos": "n.", "cn": "母亲；妈妈", "en": "A female parent." }
+      ],
+      "examples": [
+        { "en": "My mother cooks dinner for us.", "cn": "我妈妈为我们做晚餐。" },
+        { "en": "I love my mother very much.", "cn": "我非常爱我的妈妈。" }
+      ],
+      "tags": ["basic", "family", "people", "level-1"]
+    },
+    {
+      "id": "w014",
+      "spelling": "new",
+      "phonetic": "/njuː/",
+      "definitions": [
+        { "pos": "adj.", "cn": "新的", "en": "Recently made, bought, or started." }
+      ],
+      "examples": [
+        { "en": "I have a new phone.", "cn": "我有一部新手机。" },
+        { "en": "The new student is from China.", "cn": "新同学来自中国。" }
+      ],
+      "tags": ["basic", "adjective", "level-1"]
+    },
+    {
+      "id": "w015",
+      "spelling": "open",
+      "phonetic": "/ˈəʊ.pən/",
+      "definitions": [
+        { "pos": "v.", "cn": "打开", "en": "To move something so that it is no longer closed." },
+        { "pos": "adj.", "cn": "开着的；营业的", "en": "Not closed or shut." }
+      ],
+      "examples": [
+        { "en": "Please open the window.", "cn": "请打开窗户。" },
+        { "en": "The store is open until 9 PM.", "cn": "这家店营业到晚上9点。" }
+      ],
+      "tags": ["basic", "action", "level-1"]
+    },
+    {
+      "id": "w016",
+      "spelling": "play",
+      "phonetic": "/pleɪ/",
+      "definitions": [
+        { "pos": "v.", "cn": "玩；游戏", "en": "To take part in activities for enjoyment." },
+        { "pos": "v.", "cn": "演奏；播放", "en": "To perform music or to make a device produce sound." }
+      ],
+      "examples": [
+        { "en": "The children play in the garden.", "cn": "孩子们在花园里玩。" },
+        { "en": "Can you play the piano?", "cn": "你会弹钢琴吗？" }
+      ],
+      "tags": ["basic", "action", "level-1"]
+    },
+    {
+      "id": "w017",
+      "spelling": "question",
+      "phonetic": "/ˈkwes.tʃən/",
+      "definitions": [
+        { "pos": "n.", "cn": "问题", "en": "A sentence used to ask for information." },
+        { "pos": "v.", "cn": "询问；质疑", "en": "To ask someone questions about something." }
+      ],
+      "examples": [
+        { "en": "Do you have any questions?", "cn": "你有什么问题吗？" },
+        { "en": "That's a good question.", "cn": "这是一个好问题。" }
+      ],
+      "tags": ["basic", "school", "level-2"]
+    },
+    {
+      "id": "w018",
+      "spelling": "run",
+      "phonetic": "/rʌn/",
+      "definitions": [
+        { "pos": "v.", "cn": "跑；奔跑", "en": "To move faster than walking with your legs." }
+      ],
+      "examples": [
+        { "en": "I run every morning.", "cn": "我每天早上跑步。" },
+        { "en": "The dog runs fast.", "cn": "这只狗跑得很快。" }
+      ],
+      "tags": ["basic", "action", "sport", "level-1"]
+    },
+    {
+      "id": "w019",
+      "spelling": "school",
+      "phonetic": "/skuːl/",
+      "definitions": [
+        { "pos": "n.", "cn": "学校", "en": "A place where children go to learn." }
+      ],
+      "examples": [
+        { "en": "I go to school at 8 o'clock.", "cn": "我八点去上学。" },
+        { "en": "My school is near my house.", "cn": "我的学校离我家很近。" }
+      ],
+      "tags": ["basic", "building", "education", "level-1"]
+    },
+    {
+      "id": "w020",
+      "spelling": "teacher",
+      "phonetic": "/ˈtiː.tʃər/",
+      "definitions": [
+        { "pos": "n.", "cn": "老师；教师", "en": "A person whose job is to teach in a school." }
+      ],
+      "examples": [
+        { "en": "My teacher is very nice.", "cn": "我的老师很好。" },
+        { "en": "The teacher helps us learn.", "cn": "老师帮助我们学习。" }
+      ],
+      "tags": ["basic", "people", "school", "level-1"]
+    },
+    {
+      "id": "w021",
+      "spelling": "understand",
+      "phonetic": "/ˌʌn.dəˈstænd/",
+      "definitions": [
+        { "pos": "v.", "cn": "理解；明白", "en": "To know the meaning of something." }
+      ],
+      "examples": [
+        { "en": "I understand what you mean.", "cn": "我明白你的意思。" },
+        { "en": "Do you understand English?", "cn": "你懂英语吗？" }
+      ],
+      "tags": ["basic", "action", "level-2"]
+    },
+    {
+      "id": "w022",
+      "spelling": "very",
+      "phonetic": "/ˈver.i/",
+      "definitions": [
+        { "pos": "adv.", "cn": "非常；很", "en": "Used to emphasize an adjective or adverb." }
+      ],
+      "examples": [
+        { "en": "I am very happy.", "cn": "我非常高兴。" },
+        { "en": "This book is very interesting.", "cn": "这本书非常有趣。" }
+      ],
+      "tags": ["basic", "adverb", "level-1"]
+    },
+    {
+      "id": "w023",
+      "spelling": "water",
+      "phonetic": "/ˈwɔː.tər/",
+      "definitions": [
+        { "pos": "n.", "cn": "水", "en": "A clear liquid that falls as rain and is used for drinking." },
+        { "pos": "v.", "cn": "浇水", "en": "To pour water on plants." }
+      ],
+      "examples": [
+        { "en": "I drink water every day.", "cn": "我每天喝水。" },
+        { "en": "Please water the flowers.", "cn": "请给花浇水。" }
+      ],
+      "tags": ["basic", "nature", "level-1"]
+    },
+    {
+      "id": "w024",
+      "spelling": "yellow",
+      "phonetic": "/ˈjel.əʊ/",
+      "definitions": [
+        { "pos": "adj.", "cn": "黄色的", "en": "Having the color of the sun or a lemon." },
+        { "pos": "n.", "cn": "黄色", "en": "The color of the sun or a lemon." }
+      ],
+      "examples": [
+        { "en": "The sun is yellow.", "cn": "太阳是黄色的。" },
+        { "en": "I like the yellow flower.", "cn": "我喜欢这朵黄色的花。" }
+      ],
+      "tags": ["basic", "color", "level-1"]
+    },
+    {
+      "id": "w025",
+      "spelling": "zero",
+      "phonetic": "/ˈzɪə.rəʊ/",
+      "definitions": [
+        { "pos": "num.", "cn": "零", "en": "The number 0; nothing." }
+      ],
+      "examples": [
+        { "en": "The temperature is zero degrees.", "cn": "温度是零度。" },
+        { "en": "I have zero problems.", "cn": "我没有问题。" }
+      ],
+      "tags": ["basic", "number", "level-1"]
+    },
+    {
+      "id": "w026",
+      "spelling": "animal",
+      "phonetic": "/ˈæn.ɪ.məl/",
+      "definitions": [
+        { "pos": "n.", "cn": "动物", "en": "A living creature that is not a plant or a human." }
+      ],
+      "examples": [
+        { "en": "Dogs and cats are animals.", "cn": "狗和猫是动物。" },
+        { "en": "I like to see animals at the zoo.", "cn": "我喜欢在动物园看动物。" }
+      ],
+      "tags": ["basic", "nature", "level-1"]
+    },
+    {
+      "id": "w027",
+      "spelling": "beautiful",
+      "phonetic": "/ˈbjuː.tɪ.fəl/",
+      "definitions": [
+        { "pos": "adj.", "cn": "美丽的；漂亮的", "en": "Very attractive and pleasing to look at." }
+      ],
+      "examples": [
+        { "en": "The flower is beautiful.", "cn": "这朵花很美丽。" },
+        { "en": "What a beautiful day!", "cn": "多么美好的一天！" }
+      ],
+      "tags": ["basic", "adjective", "level-2"]
+    },
+    {
+      "id": "w028",
+      "spelling": "breakfast",
+      "phonetic": "/ˈbrek.fəst/",
+      "definitions": [
+        { "pos": "n.", "cn": "早餐", "en": "The first meal of the day, eaten in the morning." }
+      ],
+      "examples": [
+        { "en": "I have breakfast at 7 AM.", "cn": "我早上七点吃早餐。" },
+        { "en": "What did you have for breakfast?", "cn": "你早餐吃了什么？" }
+      ],
+      "tags": ["basic", "food", "daily-life", "level-1"]
+    },
+    {
+      "id": "w029",
+      "spelling": "clean",
+      "phonetic": "/kliːn/",
+      "definitions": [
+        { "pos": "adj.", "cn": "干净的", "en": "Free from dirt or marks." },
+        { "pos": "v.", "cn": "打扫；清洁", "en": "To remove dirt from something." }
+      ],
+      "examples": [
+        { "en": "My room is clean.", "cn": "我的房间很干净。" },
+        { "en": "Please clean your desk.", "cn": "请打扫你的桌子。" }
+      ],
+      "tags": ["basic", "adjective", "action", "level-1"]
+    },
+    {
+      "id": "w030",
+      "spelling": "dinner",
+      "phonetic": "/ˈdɪn.ər/",
+      "definitions": [
+        { "pos": "n.", "cn": "晚餐", "en": "The main meal of the day, usually eaten in the evening." }
+      ],
+      "examples": [
+        { "en": "We have dinner at 6 PM.", "cn": "我们晚上六点吃晚餐。" },
+        { "en": "Mom is cooking dinner.", "cn": "妈妈正在做晚餐。" }
+      ],
+      "tags": ["basic", "food", "daily-life", "level-1"]
+    },
+    {
+      "id": "w031",
+      "spelling": "friend",
+      "phonetic": "/frend/",
+      "definitions": [
+        { "pos": "n.", "cn": "朋友", "en": "A person you know well and like." }
+      ],
+      "examples": [
+        { "en": "She is my best friend.", "cn": "她是我最好的朋友。" },
+        { "en": "I play with my friends after school.", "cn": "放学后我和朋友们一起玩。" }
+      ],
+      "tags": ["basic", "people", "level-1"]
+    },
+    {
+      "id": "w032",
+      "spelling": "garden",
+      "phonetic": "/ˈɡɑː.dən/",
+      "definitions": [
+        { "pos": "n.", "cn": "花园", "en": "A piece of land next to a house where flowers and plants grow." }
+      ],
+      "examples": [
+        { "en": "There are many flowers in the garden.", "cn": "花园里有很多花。" },
+        { "en": "I play in the garden.", "cn": "我在花园里玩。" }
+      ],
+      "tags": ["basic", "place", "nature", "level-1"]
+    },
+    {
+      "id": "w033",
+      "spelling": "help",
+      "phonetic": "/help/",
+      "definitions": [
+        { "pos": "v.", "cn": "帮助", "en": "To make it easier for someone to do something." },
+        { "pos": "n.", "cn": "帮助；帮忙", "en": "The act of helping someone." }
+      ],
+      "examples": [
+        { "en": "Can you help me?", "cn": "你能帮帮我吗？" },
+        { "en": "Thank you for your help.", "cn": "谢谢你的帮助。" }
+      ],
+      "tags": ["basic", "action", "level-1"]
+    },
+    {
+      "id": "w034",
+      "spelling": "interesting",
+      "phonetic": "/ˈɪn.trəs.tɪŋ/",
+      "definitions": [
+        { "pos": "adj.", "cn": "有趣的", "en": "Keeping your attention because it is exciting or unusual." }
+      ],
+      "examples": [
+        { "en": "This story is very interesting.", "cn": "这个故事非常有趣。" },
+        { "en": "I find science interesting.", "cn": "我觉得科学很有趣。" }
+      ],
+      "tags": ["basic", "adjective", "level-2"]
+    },
+    {
+      "id": "w035",
+      "spelling": "job",
+      "phonetic": "/dʒɒb/",
+      "definitions": [
+        { "pos": "n.", "cn": "工作；职业", "en": "Work that you do regularly to earn money." }
+      ],
+      "examples": [
+        { "en": "My father has a good job.", "cn": "我爸爸有一份好工作。" },
+        { "en": "What is your dream job?", "cn": "你的理想工作是什么？" }
+      ],
+      "tags": ["basic", "work", "level-2"]
+    },
+    {
+      "id": "w036",
+      "spelling": "lunch",
+      "phonetic": "/lʌntʃ/",
+      "definitions": [
+        { "pos": "n.", "cn": "午餐", "en": "A meal eaten in the middle of the day." }
+      ],
+      "examples": [
+        { "en": "I have lunch at school.", "cn": "我在学校吃午餐。" },
+        { "en": "What do you want for lunch?", "cn": "你午餐想吃什么？" }
+      ],
+      "tags": ["basic", "food", "daily-life", "level-1"]
+    },
+    {
+      "id": "w037",
+      "spelling": "morning",
+      "phonetic": "/ˈmɔː.nɪŋ/",
+      "definitions": [
+        { "pos": "n.", "cn": "早晨；上午", "en": "The part of the day from when the sun rises until noon." }
+      ],
+      "examples": [
+        { "en": "Good morning!", "cn": "早上好！" },
+        { "en": "I wake up early in the morning.", "cn": "我早上醒得很早。" }
+      ],
+      "tags": ["basic", "time", "level-1"]
+    },
+    {
+      "id": "w038",
+      "spelling": "night",
+      "phonetic": "/naɪt/",
+      "definitions": [
+        { "pos": "n.", "cn": "夜晚；晚上", "en": "The time when it is dark, between evening and morning." }
+      ],
+      "examples": [
+        { "en": "Good night! Sleep well.", "cn": "晚安！睡个好觉。" },
+        { "en": "I like to read at night.", "cn": "我喜欢在晚上看书。" }
+      ],
+      "tags": ["basic", "time", "level-1"]
+    },
+    {
+      "id": "w039",
+      "spelling": "orange",
+      "phonetic": "/ˈɒr.ɪndʒ/",
+      "definitions": [
+        { "pos": "n.", "cn": "橙子；橘子", "en": "A round sweet fruit with a thick orange skin." },
+        { "pos": "adj.", "cn": "橙色的", "en": "Having the color between red and yellow." }
+      ],
+      "examples": [
+        { "en": "I like to eat oranges.", "cn": "我喜欢吃橙子。" },
+        { "en": "The sunset is orange.", "cn": "日落是橙色的。" }
+      ],
+      "tags": ["basic", "food", "fruit", "color", "level-1"]
+    },
+    {
+      "id": "w040",
+      "spelling": "park",
+      "phonetic": "/pɑːk/",
+      "definitions": [
+        { "pos": "n.", "cn": "公园", "en": "A public area with grass and trees where people can go for fun." },
+        { "pos": "v.", "cn": "停车", "en": "To leave a car in a particular place." }
+      ],
+      "examples": [
+        { "en": "We play in the park.", "cn": "我们在公园里玩。" },
+        { "en": "You can park your car here.", "cn": "你可以把车停在这里。" }
+      ],
+      "tags": ["basic", "place", "level-1"]
+    },
+    {
+      "id": "w041",
+      "spelling": "rain",
+      "phonetic": "/reɪn/",
+      "definitions": [
+        { "pos": "n.", "cn": "雨", "en": "Water that falls from clouds." },
+        { "pos": "v.", "cn": "下雨", "en": "When water falls from clouds." }
+      ],
+      "examples": [
+        { "en": "It is raining outside.", "cn": "外面在下雨。" },
+        { "en": "I like the sound of rain.", "cn": "我喜欢雨的声音。" }
+      ],
+      "tags": ["basic", "weather", "nature", "level-1"]
+    },
+    {
+      "id": "w042",
+      "spelling": "sister",
+      "phonetic": "/ˈsɪs.tər/",
+      "definitions": [
+        { "pos": "n.", "cn": "姐姐；妹妹", "en": "A girl or woman who has the same parents as you." }
+      ],
+      "examples": [
+        { "en": "My sister is younger than me.", "cn": "我妹妹比我小。" },
+        { "en": "I play with my sister.", "cn": "我和姐姐/妹妹一起玩。" }
+      ],
+      "tags": ["basic", "family", "people", "level-1"]
+    },
+    {
+      "id": "w043",
+      "spelling": "table",
+      "phonetic": "/ˈteɪ.bəl/",
+      "definitions": [
+        { "pos": "n.", "cn": "桌子", "en": "A piece of furniture with a flat top and legs." }
+      ],
+      "examples": [
+        { "en": "The book is on the table.", "cn": "书在桌子上。" },
+        { "en": "We eat at the table.", "cn": "我们在桌子旁吃饭。" }
+      ],
+      "tags": ["basic", "furniture", "level-1"]
+    },
+    {
+      "id": "w044",
+      "spelling": "tree",
+      "phonetic": "/triː/",
+      "definitions": [
+        { "pos": "n.", "cn": "树", "en": "A tall plant with a thick stem, branches, and leaves." }
+      ],
+      "examples": [
+        { "en": "The tree is very tall.", "cn": "这棵树非常高。" },
+        { "en": "Birds live in trees.", "cn": "鸟儿住在树上。" }
+      ],
+      "tags": ["basic", "nature", "plant", "level-1"]
+    },
+    {
+      "id": "w045",
+      "spelling": "umbrella",
+      "phonetic": "/ʌmˈbrel.ə/",
+      "definitions": [
+        { "pos": "n.", "cn": "雨伞", "en": "A thing that you hold over your head to keep you dry when it rains." }
+      ],
+      "examples": [
+        { "en": "Take an umbrella, it might rain.", "cn": "带把伞，可能会下雨。" },
+        { "en": "I forgot my umbrella at home.", "cn": "我把雨伞忘在家里了。" }
+      ],
+      "tags": ["basic", "object", "level-2"]
+    },
+    {
+      "id": "w046",
+      "spelling": "walk",
+      "phonetic": "/wɔːk/",
+      "definitions": [
+        { "pos": "v.", "cn": "走；步行", "en": "To move by putting one foot in front of the other." },
+        { "pos": "n.", "cn": "散步", "en": "A journey on foot." }
+      ],
+      "examples": [
+        { "en": "I walk to school every day.", "cn": "我每天走路去上学。" },
+        { "en": "Let's go for a walk.", "cn": "我们去散步吧。" }
+      ],
+      "tags": ["basic", "action", "level-1"]
+    },
+    {
+      "id": "w047",
+      "spelling": "weather",
+      "phonetic": "/ˈweð.ər/",
+      "definitions": [
+        { "pos": "n.", "cn": "天气", "en": "The condition of the air at a particular place and time." }
+      ],
+      "examples": [
+        { "en": "The weather is nice today.", "cn": "今天天气很好。" },
+        { "en": "What's the weather like?", "cn": "天气怎么样？" }
+      ],
+      "tags": ["basic", "nature", "level-2"]
+    },
+    {
+      "id": "w048",
+      "spelling": "window",
+      "phonetic": "/ˈwɪn.dəʊ/",
+      "definitions": [
+        { "pos": "n.", "cn": "窗户", "en": "An opening in a wall that lets in light and air." }
+      ],
+      "examples": [
+        { "en": "Please open the window.", "cn": "请打开窗户。" },
+        { "en": "I can see the garden through the window.", "cn": "我可以透过窗户看到花园。" }
+      ],
+      "tags": ["basic", "building", "level-1"]
+    },
+    {
+      "id": "w049",
+      "spelling": "write",
+      "phonetic": "/raɪt/",
+      "definitions": [
+        { "pos": "v.", "cn": "写；书写", "en": "To form letters or words on paper or a screen." }
+      ],
+      "examples": [
+        { "en": "I write in my diary every day.", "cn": "我每天写日记。" },
+        { "en": "Can you write your name?", "cn": "你能写你的名字吗？" }
+      ],
+      "tags": ["basic", "action", "school", "level-1"]
+    },
+    {
+      "id": "w050",
+      "spelling": "year",
+      "phonetic": "/jɪər/",
+      "definitions": [
+        { "pos": "n.", "cn": "年", "en": "A period of 12 months." }
+      ],
+      "examples": [
+        { "en": "I am 10 years old.", "cn": "我十岁了。" },
+        { "en": "Happy New Year!", "cn": "新年快乐！" }
+      ],
+      "tags": ["basic", "time", "level-1"]
+    },
+    {
+      "id": "w051",
+      "spelling": "remember",
+      "phonetic": "/rɪˈmem.bər/",
+      "definitions": [
+        { "pos": "v.", "cn": "记得；记住", "en": "To have something in your mind or be able to bring it back." }
+      ],
+      "examples": [
+        { "en": "I remember your name.", "cn": "我记得你的名字。" },
+        { "en": "Please remember to do your homework.", "cn": "请记得做作业。" }
+      ],
+      "tags": ["level-2", "action", "mind"]
+    },
+    {
+      "id": "w052",
+      "spelling": "forget",
+      "phonetic": "/fəˈɡet/",
+      "definitions": [
+        { "pos": "v.", "cn": "忘记", "en": "To be unable to remember something." }
+      ],
+      "examples": [
+        { "en": "Don't forget your keys.", "cn": "别忘了你的钥匙。" },
+        { "en": "I forgot her birthday.", "cn": "我忘了她的生日。" }
+      ],
+      "tags": ["level-2", "action", "mind"]
+    },
+    {
+      "id": "w053",
+      "spelling": "important",
+      "phonetic": "/ɪmˈpɔː.tənt/",
+      "definitions": [
+        { "pos": "adj.", "cn": "重要的", "en": "Having great value or effect." }
+      ],
+      "examples": [
+        { "en": "This is very important.", "cn": "这非常重要。" },
+        { "en": "English is an important language.", "cn": "英语是一门重要的语言。" }
+      ],
+      "tags": ["level-2", "adjective"]
+    },
+    {
+      "id": "w054",
+      "spelling": "different",
+      "phonetic": "/ˈdɪf.ər.ənt/",
+      "definitions": [
+        { "pos": "adj.", "cn": "不同的", "en": "Not the same as another." }
+      ],
+      "examples": [
+        { "en": "We have different ideas.", "cn": "我们有不同的想法。" },
+        { "en": "This book is different from that one.", "cn": "这本书和那本不一样。" }
+      ],
+      "tags": ["level-2", "adjective"]
+    },
+    {
+      "id": "w055",
+      "spelling": "easy",
+      "phonetic": "/ˈiː.zi/",
+      "definitions": [
+        { "pos": "adj.", "cn": "容易的；简单的", "en": "Not difficult; simple." }
+      ],
+      "examples": [
+        { "en": "This question is easy.", "cn": "这个问题很简单。" },
+        { "en": "English is not easy to learn.", "cn": "英语学起来不容易。" }
+      ],
+      "tags": ["level-2", "adjective"]
+    },
+    {
+      "id": "w056",
+      "spelling": "difficult",
+      "phonetic": "/ˈdɪf.ɪ.kəlt/",
+      "definitions": [
+        { "pos": "adj.", "cn": "困难的", "en": "Not easy; hard to do or understand." }
+      ],
+      "examples": [
+        { "en": "This math problem is difficult.", "cn": "这道数学题很难。" },
+        { "en": "It's difficult to wake up early.", "cn": "早起很困难。" }
+      ],
+      "tags": ["level-2", "adjective"]
+    },
+    {
+      "id": "w057",
+      "spelling": "sometimes",
+      "phonetic": "/ˈsʌm.taɪmz/",
+      "definitions": [
+        { "pos": "adv.", "cn": "有时候", "en": "On some occasions but not always." }
+      ],
+      "examples": [
+        { "en": "I sometimes walk to school.", "cn": "我有时候走路去学校。" },
+        { "en": "Sometimes it rains in summer.", "cn": "夏天有时候会下雨。" }
+      ],
+      "tags": ["level-2", "adverb", "time"]
+    },
+    {
+      "id": "w058",
+      "spelling": "always",
+      "phonetic": "/ˈɔːl.weɪz/",
+      "definitions": [
+        { "pos": "adv.", "cn": "总是；一直", "en": "At all times; every time." }
+      ],
+      "examples": [
+        { "en": "I always eat breakfast.", "cn": "我总是吃早餐。" },
+        { "en": "She is always happy.", "cn": "她总是很开心。" }
+      ],
+      "tags": ["level-2", "adverb", "time"]
+    },
+    {
+      "id": "w059",
+      "spelling": "never",
+      "phonetic": "/ˈnev.ər/",
+      "definitions": [
+        { "pos": "adv.", "cn": "从不；绝不", "en": "Not at any time; not ever." }
+      ],
+      "examples": [
+        { "en": "I never eat meat.", "cn": "我从不吃肉。" },
+        { "en": "Never give up!", "cn": "永不放弃！" }
+      ],
+      "tags": ["level-2", "adverb", "time"]
+    },
+    {
+      "id": "w060",
+      "spelling": "together",
+      "phonetic": "/təˈɡeð.ər/",
+      "definitions": [
+        { "pos": "adv.", "cn": "一起；共同", "en": "With each other; at the same time." }
+      ],
+      "examples": [
+        { "en": "We work together.", "cn": "我们一起工作。" },
+        { "en": "Let's go to the park together.", "cn": "我们一起去公园吧。" }
+      ],
+      "tags": ["level-2", "adverb"]
+    }
+  ]
+}
